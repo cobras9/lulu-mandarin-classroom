@@ -1,4 +1,4 @@
-# 🌈 Lulu Mandarin Classroom｜露露華語教室
+# 🌈 Lulu Mandarin Classroom｜小光頭華語教室
 
 為在紐西蘭成長的 **8–12 歲華裔兒童**設計的互動華語教學網站。
 
